@@ -1,0 +1,14 @@
+# Compiled files
+*.class
+/build/
+/target/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Server runtime files
+/.metadata/
+/Servers/
+
